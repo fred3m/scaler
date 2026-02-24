@@ -1,0 +1,765 @@
+[
+  {
+    "id": "ceres",
+    "name": "Ceres",
+    "category": "asteroid",
+    "size_km": 946,
+    "description": "Largest object in the asteroid belt"
+  },
+  {
+    "id": "vesta",
+    "name": "Vesta",
+    "category": "asteroid",
+    "size_km": 525,
+    "description": "Second-largest asteroid in the main belt"
+  },
+  {
+    "id": "pallas",
+    "name": "Pallas",
+    "category": "asteroid",
+    "size_km": 512,
+    "description": "Third-largest asteroid in the main belt"
+  },
+  {
+    "id": "bennu",
+    "name": "Bennu",
+    "category": "asteroid",
+    "size_km": 0.49,
+    "description": "Near-Earth asteroid visited by OSIRIS-REx"
+  },
+  {
+    "id": "halley-comet",
+    "name": "Halley's Comet",
+    "category": "comet",
+    "size_km": 11,
+    "description": "Famous short-period comet visible every 75-79 years"
+  },
+  {
+    "id": "pluto",
+    "name": "Pluto",
+    "category": "dwarf-planet",
+    "size_km": 2370,
+    "description": "Dwarf planet in the Kuiper belt with a heart-shaped feature"
+  },
+  {
+    "id": "eris",
+    "name": "Eris",
+    "category": "dwarf-planet",
+    "size_km": 2326,
+    "description": "Most massive known dwarf planet in the solar system"
+  },
+  {
+    "id": "haumea",
+    "name": "Haumea",
+    "category": "dwarf-planet",
+    "size_km": 1560,
+    "description": "Elongated dwarf planet with two known moons"
+  },
+  {
+    "id": "makemake",
+    "name": "Makemake",
+    "category": "dwarf-planet",
+    "size_km": 1430,
+    "description": "Dwarf planet in the Kuiper belt"
+  },
+  {
+    "id": "football-field",
+    "name": "Football Field",
+    "category": "everyday",
+    "size_km": 0.09144,
+    "description": "American football field, 300 ft (100 yards) long"
+  },
+  {
+    "id": "giant-beach-ball",
+    "name": "Giant Beach Ball",
+    "category": "everyday",
+    "size_km": 0.0027432,
+    "description": "9 ft diameter beach ball"
+  },
+  {
+    "id": "large-beach-ball",
+    "name": "Large Beach Ball",
+    "category": "everyday",
+    "size_km": 0.0018288,
+    "description": "6 ft diameter beach ball"
+  },
+  {
+    "id": "beach-ball",
+    "name": "Beach Ball",
+    "category": "everyday",
+    "size_km": 0.00060960,
+    "description": "Standard 24 in beach ball"
+  },
+  {
+    "id": "watermelon",
+    "name": "Watermelon",
+    "category": "everyday",
+    "size_km": 0.00030480,
+    "description": "12 in diameter watermelon"
+  },
+  {
+    "id": "dinner-plate",
+    "name": "Dinner Plate",
+    "category": "everyday",
+    "size_km": 0.00025400,
+    "description": "Standard 10 in dinner plate"
+  },
+  {
+    "id": "basketball",
+    "name": "Basketball",
+    "category": "everyday",
+    "size_km": 0.00024257,
+    "description": "Standard basketball, 9.55 in diameter"
+  },
+  {
+    "id": "soccer-ball",
+    "name": "Soccer Ball",
+    "category": "everyday",
+    "size_km": 0.00021971,
+    "description": "Standard soccer ball, 8.65 in diameter"
+  },
+  {
+    "id": "bowling-ball",
+    "name": "Bowling Ball",
+    "category": "everyday",
+    "size_km": 0.00021590,
+    "description": "Standard bowling ball, 8.5 in diameter"
+  },
+  {
+    "id": "volleyball",
+    "name": "Volleyball",
+    "category": "everyday",
+    "size_km": 0.00021082,
+    "description": "Standard volleyball, 8.3 in diameter"
+  },
+  {
+    "id": "large-cantaloupe",
+    "name": "Large Cantaloupe",
+    "category": "everyday",
+    "size_km": 0.00017780,
+    "description": "7 in diameter cantaloupe"
+  },
+  {
+    "id": "grapefruit",
+    "name": "Grapefruit",
+    "category": "everyday",
+    "size_km": 0.00012700,
+    "description": "5 in diameter grapefruit"
+  },
+  {
+    "id": "softball",
+    "name": "Softball",
+    "category": "everyday",
+    "size_km": 0.00009652,
+    "description": "Standard softball, 3.8 in diameter"
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "category": "everyday",
+    "size_km": 0.00008890,
+    "description": "3.5 in diameter orange"
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "category": "everyday",
+    "size_km": 0.00007620,
+    "description": "3 in diameter apple"
+  },
+  {
+    "id": "baseball",
+    "name": "Baseball",
+    "category": "everyday",
+    "size_km": 0.00007366,
+    "description": "Standard baseball, 2.9 in diameter"
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon",
+    "category": "everyday",
+    "size_km": 0.00007112,
+    "description": "2.8 in diameter lemon"
+  },
+  {
+    "id": "tennis-ball",
+    "name": "Tennis Ball",
+    "category": "everyday",
+    "size_km": 0.00006858,
+    "description": "Standard tennis ball, 2.7 in diameter"
+  },
+  {
+    "id": "nectarine",
+    "name": "Nectarine",
+    "category": "everyday",
+    "size_km": 0.00006350,
+    "description": "2.5 in diameter nectarine"
+  },
+  {
+    "id": "lime",
+    "name": "Lime",
+    "category": "everyday",
+    "size_km": 0.00005080,
+    "description": "2 in diameter lime"
+  },
+  {
+    "id": "large-strawberry",
+    "name": "Large Strawberry",
+    "category": "everyday",
+    "size_km": 0.00005080,
+    "description": "2 in diameter strawberry"
+  },
+  {
+    "id": "golf-ball",
+    "name": "Golf Ball",
+    "category": "everyday",
+    "size_km": 0.00004267,
+    "description": "Standard golf ball, 1.68 in diameter"
+  },
+  {
+    "id": "ping-pong-ball",
+    "name": "Ping Pong Ball",
+    "category": "everyday",
+    "size_km": 0.00003988,
+    "description": "Standard table tennis ball, 1.57 in diameter"
+  },
+  {
+    "id": "walnut",
+    "name": "Walnut",
+    "category": "everyday",
+    "size_km": 0.00003048,
+    "description": "1.2 in diameter walnut"
+  },
+  {
+    "id": "quarter-coin",
+    "name": "Quarter (coin)",
+    "category": "everyday",
+    "size_km": 0.00002438,
+    "description": "US quarter, 0.96 in diameter"
+  },
+  {
+    "id": "cherry",
+    "name": "Cherry",
+    "category": "everyday",
+    "size_km": 0.00002032,
+    "description": "0.8 in diameter cherry"
+  },
+  {
+    "id": "grape",
+    "name": "Grape",
+    "category": "everyday",
+    "size_km": 0.00001905,
+    "description": "0.75 in diameter grape"
+  },
+  {
+    "id": "penny-coin",
+    "name": "Penny (coin)",
+    "category": "everyday",
+    "size_km": 0.00001905,
+    "description": "US penny, 0.75 in diameter"
+  },
+  {
+    "id": "dime",
+    "name": "Dime",
+    "category": "everyday",
+    "size_km": 0.00001803,
+    "description": "US dime, 0.71 in diameter"
+  },
+  {
+    "id": "marble",
+    "name": "Marble",
+    "category": "everyday",
+    "size_km": 0.00001600,
+    "description": "Standard marble, 0.63 in diameter"
+  },
+  {
+    "id": "raspberry",
+    "name": "Raspberry",
+    "category": "everyday",
+    "size_km": 0.00001524,
+    "description": "0.6 in diameter raspberry"
+  },
+  {
+    "id": "blueberry",
+    "name": "Blueberry",
+    "category": "everyday",
+    "size_km": 0.00001270,
+    "description": "0.5 in diameter blueberry"
+  },
+  {
+    "id": "pea",
+    "name": "Pea",
+    "category": "everyday",
+    "size_km": 0.00000762,
+    "description": "0.3 in diameter pea"
+  },
+  {
+    "id": "grain-of-rice",
+    "name": "Grain of Rice",
+    "category": "everyday",
+    "size_km": 0.000007,
+    "description": "Single grain of rice, about 7 mm"
+  },
+  {
+    "id": "pencil-eraser",
+    "name": "Pencil Eraser",
+    "category": "everyday",
+    "size_km": 0.000006,
+    "description": "Standard pencil eraser, about 6 mm"
+  },
+  {
+    "id": "sesame-seed",
+    "name": "Sesame Seed",
+    "category": "everyday",
+    "size_km": 0.000003,
+    "description": "Single sesame seed, about 3 mm"
+  },
+  {
+    "id": "pinhead",
+    "name": "Pinhead",
+    "category": "everyday",
+    "size_km": 0.0000015,
+    "description": "Head of a sewing pin, about 1.5 mm"
+  },
+  {
+    "id": "poppy-seed",
+    "name": "Poppy Seed",
+    "category": "everyday",
+    "size_km": 0.000001,
+    "description": "Single poppy seed, about 1 mm"
+  },
+  {
+    "id": "grain-of-sand",
+    "name": "Grain of Sand",
+    "category": "everyday",
+    "size_km": 0.0000005,
+    "description": "Medium grain of sand, about 0.5 mm"
+  },
+  {
+    "id": "ic-1101",
+    "name": "IC 1101",
+    "category": "galaxy",
+    "size_km": 5.6769e+18,
+    "description": "One of the largest known galaxies, about 600,000 light-years across"
+  },
+  {
+    "id": "andromeda-galaxy",
+    "name": "Andromeda Galaxy",
+    "category": "galaxy",
+    "size_km": 2.08142e+18,
+    "description": "Nearest large galaxy to the Milky Way, about 220,000 light-years across"
+  },
+  {
+    "id": "milky-way",
+    "name": "Milky Way",
+    "category": "galaxy",
+    "size_km": 9.461e+17,
+    "description": "Our home galaxy, about 100,000 light-years in diameter"
+  },
+  {
+    "id": "large-magellanic-cloud",
+    "name": "Large Magellanic Cloud",
+    "category": "galaxy",
+    "size_km": 1.32446e+17,
+    "description": "Satellite galaxy of the Milky Way, about 14,000 light-years across"
+  },
+  {
+    "id": "africa",
+    "name": "Africa",
+    "category": "geographic",
+    "size_km": 8000,
+    "description": "North-south extent of Africa"
+  },
+  {
+    "id": "united-states",
+    "name": "United States",
+    "category": "geographic",
+    "size_km": 4313,
+    "description": "East-west extent of the contiguous United States"
+  },
+  {
+    "id": "mediterranean-sea",
+    "name": "Mediterranean Sea",
+    "category": "geographic",
+    "size_km": 3860,
+    "description": "Length of the Mediterranean Sea"
+  },
+  {
+    "id": "great-barrier-reef",
+    "name": "Great Barrier Reef",
+    "category": "geographic",
+    "size_km": 2300,
+    "description": "World's largest coral reef system off the coast of Australia"
+  },
+  {
+    "id": "grand-canyon",
+    "name": "Grand Canyon",
+    "category": "geographic",
+    "size_km": 446,
+    "description": "Length of the Grand Canyon in Arizona"
+  },
+  {
+    "id": "mount-everest",
+    "name": "Mount Everest",
+    "category": "geographic",
+    "size_km": 8.849,
+    "description": "Height of Earth's tallest mountain"
+  },
+  {
+    "id": "amoeba",
+    "name": "Amoeba",
+    "category": "microscopic",
+    "size_km": 0.0000005,
+    "description": "Single-celled organism, about 500 micrometers"
+  },
+  {
+    "id": "human-egg-cell",
+    "name": "Human Egg Cell",
+    "category": "microscopic",
+    "size_km": 0.00000012,
+    "description": "Largest human cell, about 120 micrometers"
+  },
+  {
+    "id": "human-hair-width",
+    "name": "Human Hair Width",
+    "category": "microscopic",
+    "size_km": 0.00000007,
+    "description": "Width of a human hair, about 70 micrometers"
+  },
+  {
+    "id": "grain-of-pollen",
+    "name": "Grain of Pollen",
+    "category": "microscopic",
+    "size_km": 0.000000025,
+    "description": "Single pollen grain, about 25 micrometers"
+  },
+  {
+    "id": "white-blood-cell",
+    "name": "White Blood Cell",
+    "category": "microscopic",
+    "size_km": 0.000000015,
+    "description": "Immune system cell, about 15 micrometers"
+  },
+  {
+    "id": "red-blood-cell",
+    "name": "Red Blood Cell",
+    "category": "microscopic",
+    "size_km": 0.000000008,
+    "description": "Oxygen-carrying blood cell, about 8 micrometers"
+  },
+  {
+    "id": "bacterium-e-coli",
+    "name": "Bacterium (E. coli)",
+    "category": "microscopic",
+    "size_km": 0.000000002,
+    "description": "Common bacterium, about 2 micrometers"
+  },
+  {
+    "id": "influenza-virus",
+    "name": "Virus (Influenza)",
+    "category": "microscopic",
+    "size_km": 0.0000000001,
+    "description": "Influenza virus particle, about 100 nanometers"
+  },
+  {
+    "id": "dna-width",
+    "name": "DNA Width",
+    "category": "microscopic",
+    "size_km": 0.000000000002,
+    "description": "Width of the DNA double helix, about 2 nanometers"
+  },
+  {
+    "id": "water-molecule",
+    "name": "Water Molecule",
+    "category": "microscopic",
+    "size_km": 0.000000000000275,
+    "description": "Single water molecule (H2O), about 0.275 nanometers"
+  },
+  {
+    "id": "hydrogen-atom",
+    "name": "Hydrogen Atom",
+    "category": "microscopic",
+    "size_km": 0.00000000000012,
+    "description": "Simplest atom, about 0.12 nanometers"
+  },
+  {
+    "id": "ganymede",
+    "name": "Ganymede",
+    "category": "moon",
+    "size_km": 5268,
+    "description": "Largest moon in the solar system, orbits Jupiter"
+  },
+  {
+    "id": "titan",
+    "name": "Titan",
+    "category": "moon",
+    "size_km": 5150,
+    "description": "Saturn's largest moon with a thick atmosphere"
+  },
+  {
+    "id": "callisto",
+    "name": "Callisto",
+    "category": "moon",
+    "size_km": 4821,
+    "description": "Second-largest moon of Jupiter"
+  },
+  {
+    "id": "io",
+    "name": "Io",
+    "category": "moon",
+    "size_km": 3643,
+    "description": "Most volcanically active body in the solar system"
+  },
+  {
+    "id": "moon",
+    "name": "Moon",
+    "category": "moon",
+    "size_km": 3475,
+    "description": "Earth's only natural satellite"
+  },
+  {
+    "id": "europa",
+    "name": "Europa",
+    "category": "moon",
+    "size_km": 3122,
+    "description": "Icy moon of Jupiter with a subsurface ocean"
+  },
+  {
+    "id": "triton",
+    "name": "Triton",
+    "category": "moon",
+    "size_km": 2707,
+    "description": "Largest moon of Neptune, likely a captured Kuiper belt object"
+  },
+  {
+    "id": "enceladus",
+    "name": "Enceladus",
+    "category": "moon",
+    "size_km": 504,
+    "description": "Icy moon of Saturn with geysers of water vapor"
+  },
+  {
+    "id": "mimas",
+    "name": "Mimas",
+    "category": "moon",
+    "size_km": 396,
+    "description": "Small moon of Saturn with a large impact crater"
+  },
+  {
+    "id": "phobos",
+    "name": "Phobos",
+    "category": "moon",
+    "size_km": 22.4,
+    "description": "Larger moon of Mars, irregularly shaped"
+  },
+  {
+    "id": "deimos",
+    "name": "Deimos",
+    "category": "moon",
+    "size_km": 12.4,
+    "description": "Smaller moon of Mars"
+  },
+  {
+    "id": "eagle-nebula",
+    "name": "Eagle Nebula",
+    "category": "nebula",
+    "size_km": 6.6127e+14,
+    "description": "Home of the Pillars of Creation, about 70 light-years across"
+  },
+  {
+    "id": "orion-nebula",
+    "name": "Orion Nebula",
+    "category": "nebula",
+    "size_km": 2.27064e+14,
+    "description": "Brightest diffuse nebula visible to the naked eye, about 24 light-years across"
+  },
+  {
+    "id": "crab-nebula",
+    "name": "Crab Nebula",
+    "category": "nebula",
+    "size_km": 1.04153e+14,
+    "description": "Supernova remnant in Taurus, about 11 light-years across"
+  },
+  {
+    "id": "jupiter",
+    "name": "Jupiter",
+    "category": "planet",
+    "size_km": 142984,
+    "description": "Largest planet in the solar system"
+  },
+  {
+    "id": "saturn",
+    "name": "Saturn",
+    "category": "planet",
+    "size_km": 120536,
+    "description": "Second-largest planet, famous for its ring system"
+  },
+  {
+    "id": "uranus",
+    "name": "Uranus",
+    "category": "planet",
+    "size_km": 51118,
+    "description": "Ice giant that rotates on its side"
+  },
+  {
+    "id": "neptune",
+    "name": "Neptune",
+    "category": "planet",
+    "size_km": 49528,
+    "description": "Farthest planet from the Sun"
+  },
+  {
+    "id": "earth",
+    "name": "Earth",
+    "category": "planet",
+    "size_km": 12756,
+    "description": "Our home planet, the third from the Sun"
+  },
+  {
+    "id": "venus",
+    "name": "Venus",
+    "category": "planet",
+    "size_km": 12104,
+    "description": "Hottest planet in the solar system"
+  },
+  {
+    "id": "mars",
+    "name": "Mars",
+    "category": "planet",
+    "size_km": 6792,
+    "description": "The Red Planet, fourth from the Sun"
+  },
+  {
+    "id": "mercury",
+    "name": "Mercury",
+    "category": "planet",
+    "size_km": 4879,
+    "description": "Smallest planet, closest to the Sun"
+  },
+  {
+    "id": "uy-scuti",
+    "name": "UY Scuti",
+    "category": "star",
+    "size_km": 2376720000,
+    "description": "One of the largest known stars, about 1,708 solar diameters"
+  },
+  {
+    "id": "vy-canis-majoris",
+    "name": "VY Canis Majoris",
+    "category": "star",
+    "size_km": 1975200000,
+    "description": "Red hypergiant star, about 1,420 solar diameters"
+  },
+  {
+    "id": "betelgeuse",
+    "name": "Betelgeuse",
+    "category": "star",
+    "size_km": 1234560000,
+    "description": "Red supergiant in Orion, about 887 solar diameters"
+  },
+  {
+    "id": "rigel",
+    "name": "Rigel",
+    "category": "star",
+    "size_km": 102312000,
+    "description": "Blue supergiant in Orion, about 73.5 solar diameters"
+  },
+  {
+    "id": "polaris",
+    "name": "Polaris",
+    "category": "star",
+    "size_km": 65472000,
+    "description": "The North Star, a yellow supergiant about 47 solar diameters"
+  },
+  {
+    "id": "aldebaran",
+    "name": "Aldebaran",
+    "category": "star",
+    "size_km": 61656000,
+    "description": "Brightest star in Taurus, about 44.3 solar diameters"
+  },
+  {
+    "id": "arcturus",
+    "name": "Arcturus",
+    "category": "star",
+    "size_km": 35496000,
+    "description": "Brightest star in Bootes, about 25.5 solar diameters"
+  },
+  {
+    "id": "sirius",
+    "name": "Sirius",
+    "category": "star",
+    "size_km": 2381400,
+    "description": "Brightest star in the night sky, about 1.711 solar diameters"
+  },
+  {
+    "id": "alpha-centauri-a",
+    "name": "Alpha Centauri A",
+    "category": "star",
+    "size_km": 1703400,
+    "description": "Closest Sun-like star, about 1.2234 solar diameters"
+  },
+  {
+    "id": "sun",
+    "name": "Sun",
+    "category": "star",
+    "size_km": 1392000,
+    "description": "Our star, a G-type main-sequence yellow dwarf"
+  },
+  {
+    "id": "proxima-centauri",
+    "name": "Proxima Centauri",
+    "category": "star",
+    "size_km": 214550,
+    "description": "Nearest star to the Sun, a red dwarf about 0.1542 solar diameters"
+  },
+  {
+    "id": "golden-gate-bridge",
+    "name": "Golden Gate Bridge",
+    "category": "structure",
+    "size_km": 2.737,
+    "description": "Iconic suspension bridge in San Francisco, total span"
+  },
+  {
+    "id": "burj-khalifa",
+    "name": "Burj Khalifa",
+    "category": "structure",
+    "size_km": 0.828,
+    "description": "Tallest building in the world, in Dubai"
+  },
+  {
+    "id": "empire-state-building",
+    "name": "Empire State Building",
+    "category": "structure",
+    "size_km": 0.443,
+    "description": "Iconic New York City skyscraper"
+  },
+  {
+    "id": "eiffel-tower",
+    "name": "Eiffel Tower",
+    "category": "structure",
+    "size_km": 0.324,
+    "description": "Wrought-iron lattice tower in Paris"
+  },
+  {
+    "id": "great-pyramid-of-giza",
+    "name": "Great Pyramid of Giza",
+    "category": "structure",
+    "size_km": 0.139,
+    "description": "Oldest of the Seven Wonders of the Ancient World"
+  },
+  {
+    "id": "international-space-station",
+    "name": "International Space Station",
+    "category": "structure",
+    "size_km": 0.109,
+    "description": "Largest modular space station in low Earth orbit"
+  },
+  {
+    "id": "statue-of-liberty",
+    "name": "Statue of Liberty",
+    "category": "structure",
+    "size_km": 0.093,
+    "description": "Iconic copper statue on Liberty Island, New York"
+  }
+]

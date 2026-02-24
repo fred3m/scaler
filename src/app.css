@@ -1,79 +1,73 @@
-:root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
+@import "tailwindcss";
 
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+@theme {
+  /* Cosmos dark palette */
+  --color-cosmos-950: #050a18;
+  --color-cosmos-900: #0a1428;
+  --color-cosmos-800: #0f1f3d;
+  --color-cosmos-700: #162d52;
+  --color-cosmos-600: #1e3a68;
+  --color-cosmos-500: #2a4f8a;
+  --color-cosmos-400: #4a7abf;
+  --color-cosmos-300: #7da3d9;
+  --color-cosmos-200: #b0c8eb;
+  --color-cosmos-100: #dce6f5;
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  /* Category colors */
+  --color-cat-star: #fbbf24;
+  --color-cat-planet: #60a5fa;
+  --color-cat-dwarf-planet: #a78bfa;
+  --color-cat-moon: #9ca3af;
+  --color-cat-asteroid: #78716c;
+  --color-cat-comet: #67e8f9;
+  --color-cat-galaxy: #c084fc;
+  --color-cat-nebula: #f472b6;
+  --color-cat-everyday: #34d399;
+  --color-cat-geographic: #a3e635;
+  --color-cat-microscopic: #fb923c;
+  --color-cat-structure: #f87171;
+
+  /* Accent */
+  --color-accent: #6366f1;
+  --color-accent-hover: #818cf8;
 }
 
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
+/* Base styles */
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
   min-height: 100vh;
+  background-color: var(--color-cosmos-950);
+  color: var(--color-cosmos-100);
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
+/* Scrollbar theming */
+::-webkit-scrollbar {
+  width: 8px;
 }
 
-.card {
-  padding: 2em;
+::-webkit-scrollbar-track {
+  background: var(--color-cosmos-900);
 }
 
-#app {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+::-webkit-scrollbar-thumb {
+  background: var(--color-cosmos-600);
+  border-radius: 4px;
 }
 
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-cosmos-500);
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
+/* Focus ring */
+*:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
 }

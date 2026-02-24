@@ -1,54 +1,59 @@
 # Roadmap
 
-## Phase 1: Core MVP
+## Phase 1: Core MVP (Complete)
 
 Get the basic scale engine working with a usable UI.
 
 ### Data
-- [ ] Create `catalog.json` with ~100+ objects spanning all categories:
-  - Solar system bodies (Sun, planets, major moons, dwarf planets, notable asteroids)
-  - Stars (Betelgeuse, Sirius, Proxima Centauri, VY Canis Majoris, etc.)
-  - Everyday objects (balls, fruits, coins, vehicles, buildings, landmarks)
-  - Geographic features (mountains, lakes, countries, continents)
+- [x] Create `catalog.json` with 109 objects spanning all 12 categories:
+  - Solar system bodies (Sun, 8 planets, Moon, Pluto, major moons, dwarf planets, asteroids, Halley's comet)
+  - Stars (Betelgeuse, Sirius, Proxima Centauri, VY Canis Majoris, UY Scuti, etc.)
+  - Everyday objects (39 items: balls, fruits, coins, plates, seeds, grains)
+  - Geographic features (mountains, reefs, seas, countries, continents)
+  - Structures (Eiffel Tower, Burj Khalifa, Golden Gate Bridge, ISS, etc.)
   - Microscopic items (cells, bacteria, viruses, atoms, molecules)
-- [ ] Gather Creative Commons images for as many catalog items as possible
-- [ ] Define preset distances (Earth–Moon, Earth–Sun, to Alpha Centauri, galactic center, etc.)
-- [ ] Define unit conversion tables
+  - Galaxies (Milky Way, Andromeda, IC 1101, LMC)
+  - Nebulae (Orion, Eagle, Crab)
+- [x] Define 23 preset distances (Earth–Moon, Sun to all planets, asteroid/Kuiper/Oort belts, to Alpha Centauri, Sirius, Betelgeuse, galactic center, Andromeda)
+- [x] Define unit conversion tables (14 units: metric, imperial, scientific)
+- [ ] Gather Creative Commons images for catalog items
 
 ### Core Logic
-- [ ] Implement unit conversion utilities (`units.ts`)
-- [ ] Implement scale factor computation (`scaling.ts`)
-- [ ] Implement best-unit auto-selection (`format.ts`)
-- [ ] Implement nearest-comparable-object matching (`matching.ts`)
-- [ ] Create scale store with Svelte 5 runes (`scale.svelte.ts`)
-- [ ] Create results store (`results.svelte.ts`)
+- [x] Implement unit conversion utilities (`units.ts`)
+- [x] Implement scale factor computation (`scaling.ts`)
+- [x] Implement best-unit auto-selection (`format.ts`)
+- [x] Implement nearest-comparable-object matching (`matching.ts`, 1.5x threshold)
+- [x] Create scale store with Svelte 5 runes (`scale.svelte.ts`)
+- [x] Create results store (`results.svelte.ts`)
 
 ### UI Components
-- [ ] App shell with Header
-- [ ] ScaleSetup component (reference + scale target)
-- [ ] ItemSelector with Object tab (searchable dropdown)
-- [ ] ItemSelector with Custom Size tab (number + unit)
-- [ ] ResultsPanel with grid of ResultCards
-- [ ] ResultCard showing real size, scaled size, comparable object, and images
-- [ ] Responsive layout (desktop grid, mobile stack)
+- [x] App shell with Header (title + unit system segmented toggle)
+- [x] ScaleSetup component (reference + scale target side-by-side panels)
+- [x] ItemSelector with Object tab (searchable dropdown grouped by category)
+- [x] ItemSelector with Custom Size tab (number + unit picker)
+- [x] ItemSelector with Distance tab (preset distance picker)
+- [x] ResultsPanel with responsive grid of ResultCards + Add Item button
+- [x] ResultCard showing real size, scaled size, comparable object, category color placeholder
+- [x] Quick preset buttons: Solar System Sizes, Space Distances, Star Sizes, Microscopic World, Earth as a Marble
+- [x] Category color helper (maps category to Tailwind color classes)
+- [x] Responsive layout (desktop 4-col grid → tablet 2-col → mobile stack)
 
 ### Styling
-- [ ] Set up Tailwind CSS
-- [ ] Dark cosmic theme
-- [ ] Category color coding
+- [x] Tailwind CSS v4 with CSS-first `@theme` config
+- [x] Dark cosmic theme (cosmos-950 through cosmos-100 palette)
+- [x] Category color coding (12 distinct colors)
+- [x] Scrollbar theming, focus ring styling
 
 ## Phase 2: Enhanced Features
 
 Build out the remaining input methods and richer interactions.
 
 ### Data
-- [ ] Add distance catalog entries for distance mode
 - [ ] Expand everyday objects catalog for better matching coverage
+- [ ] Add more distance presets (terrestrial distances, within-solar-system distances)
 
 ### Features
 - [ ] Distance mode toggle (scale distances instead of diameters)
-- [ ] ItemSelector Distance tab (preset distance picker)
-- [ ] Quick preset buttons (Solar System sizes, Solar System distances, Stars)
 - [ ] Sort options for results (by scaled size, real size, alphabetical)
 - [ ] Persist user selections in URL query params or localStorage
 

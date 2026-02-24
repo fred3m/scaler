@@ -2,7 +2,7 @@
 
 ## Application Overview
 
-Scaler (working title) is an app that allows people to understand just how large the solar system, let alone the universe is, and yet how small it gets when going down in size. To do that the app will have a large number of objects with their approximate sizes that allow users to pick an object or distance and associate that with another object or distance.
+Scaler is an app that allows people to understand just how large the solar system, let alone the universe is, and yet how small it gets when going down in size. To do that the app has a large catalog of objects with their sizes that allow users to pick an object or distance and associate that with another object or distance.
 
 ### Core Features
 
@@ -12,7 +12,7 @@ Scaler (working title) is an app that allows people to understand just how large
   - Distance selection: Users choose from a set of predetermined distances,
     like the mean distance from the Earth to the Sun,
     the distance to the center of the galaxy, etc.
-  - Map locations: Users can choose locations in Google Maps and get the distance between them
+  - Map locations: Users can choose locations in Google Maps and get the distance between them (Phase 3)
 
 - **Set Scale**
   - Using the input selectors users set the scale of the input item. For example the item is Jupiter and the size scale is a basketball
@@ -22,49 +22,57 @@ Scaler (working title) is an app that allows people to understand just how large
     In other words if the user adds all of the planets then they will be scaled using
     the scale set for the input (eg. Saturn is a soccer ball, Neptune is a tomato, etc)
 
+- **Quick Presets**
+  - Solar System Sizes: Sun as basketball, all planets as result cards
+  - Space Distances: Neptune orbit as football field, all solar system distances as results
+  - Star Sizes: Sun as basketball, notable stars compared
+  - Microscopic World: Human hair as football field, cells/bacteria/atoms as results
+  - Earth as a Marble: Earth as 1-inch marble, planets scaled accordingly
+
 ## Data
 
-Some basic solar system data is contained in public/data. That data is from NASA and should be correct. I also have a python script that I currently use to generate size scales. It contains some other objects that I've used in the past for models. I'd like you to create a much larger list of perhaps dozens or even a hundred or so objects at different size scales and we'll download creative commons images for as many of those objects as possible. The ones that we can't find images for I'll generate using AI.
+The master catalog (`public/data/catalog.json`) contains 109 objects across 12 categories. Solar system data is sourced from NASA. The Python reference scripts (`python/solar_system.py`, `python/transpose_tbl.py`) contain the original scale calculation logic that the app's algorithms are based on.
 
 ## Tech Stack
 
 - **Svelte 5** with Vite (no SvelteKit) — single-page app
 - **TypeScript** in strict mode
-- **Tailwind CSS** for styling
+- **Tailwind CSS v4** with CSS-first `@theme` config (no tailwind.config.js)
 - **Svelte 5 runes** (`$state`, `$derived`, `$effect`) for state management
 
 ## Project Structure
 
 ```
 src/
-├── App.svelte                  # Root component
+├── App.svelte                  # Root component — loads catalog, sets defaults, composes layout
 ├── main.ts                     # Entry point
-├── app.css                     # Global styles / Tailwind directives
+├── app.css                     # Tailwind directives + @theme (cosmos palette, category colors)
 ├── lib/
 │   ├── components/
-│   │   ├── Header.svelte           # App header with title and unit toggle
+│   │   ├── Header.svelte           # App header with title and unit system toggle
 │   │   ├── ScaleSetup.svelte       # Reference + Scale Target panel pair
 │   │   ├── ItemSelector.svelte     # Reusable selector (Object / Custom / Distance tabs)
 │   │   ├── ResultsPanel.svelte     # Grid of result cards with Add button
 │   │   ├── ResultCard.svelte       # Single scaled item display
-│   │   └── PresetButtons.svelte    # Quick preset scenario buttons
+│   │   ├── PresetButtons.svelte    # Quick preset scenario buttons
+│   │   └── categoryHelpers.ts      # Category label + color class helpers
 │   ├── stores/
-│   │   ├── scale.svelte.ts         # Core scale state (reference, target, factor)
-│   │   └── results.svelte.ts       # Scaled results list state
+│   │   ├── scale.svelte.ts         # Core scale state (reference, target, unit system, derived factor)
+│   │   └── results.svelte.ts       # Scaled results list state (derived scaled sizes + matches)
 │   ├── data/
-│   │   ├── catalog.ts              # Master object catalog (loaded from JSON)
-│   │   ├── distances.ts            # Preset distance definitions
-│   │   ├── everyday-objects.ts     # Everyday comparison objects
-│   │   └── units.ts                # Unit definitions and conversions
+│   │   ├── catalog.ts              # Master object catalog (async loader from JSON)
+│   │   ├── distances.ts            # 23 preset distance definitions
+│   │   ├── everyday-objects.ts     # Everyday comparison object extractor
+│   │   └── units.ts                # 14 unit definitions and conversion functions
 │   ├── utils/
-│   │   ├── scaling.ts              # Scale factor computation, unit auto-selection
-│   │   ├── matching.ts             # Find nearest comparable everyday object
-│   │   └── format.ts               # Number formatting, unit display
+│   │   ├── scaling.ts              # Scale factor computation, apply scale
+│   │   ├── matching.ts             # Find nearest comparable everyday object (1.5x threshold)
+│   │   └── format.ts               # Number formatting, best unit selection, scale factor display
 │   └── types/
-│       └── index.ts                # All TypeScript interfaces
+│       └── index.ts                # All TypeScript interfaces and type guards
 public/
 ├── data/
-│   ├── catalog.json                # Master object catalog (generated from CSVs + additions)
+│   ├── catalog.json                # 109-item master catalog (12 categories)
 │   ├── input_ss_data.csv           # Raw NASA data (tab-separated)
 │   ├── planet_data.csv             # NASA planet data (includes Sun)
 │   └── ss_data.csv                 # Transposed/cleaned solar system data
@@ -200,7 +208,7 @@ Imperial follows similar logic with inches → feet → miles.
 
 ### Nearest Comparable Object
 
-For a scaled size, find the everyday object whose size is closest (by ratio). Only return a match if the ratio is within ~2x (i.e., not wildly off). This is the same logic as `get_nearest_obj` in the Python script.
+For a scaled size, find the everyday object whose size is closest (by ratio). Only return a match if the ratio is within 1.5x (matching the Python reference script's `get_nearest_obj` threshold).
 
 ## Data Pipeline
 
@@ -210,7 +218,15 @@ The master catalog (`public/data/catalog.json`) is the single source of truth fo
 
 1. Solar system data from the NASA CSVs (planets, Sun, Moon, Pluto)
 2. Additional astronomical objects (other moons, asteroids, stars, galaxies, nebulae)
-3. Everyday comparison objects (from the Python script's `objects` dict, expanded significantly)
-4. Structures and geographic features
+3. Everyday comparison objects (from the Python script's `objects` dict, expanded to 39 items)
+4. Structures, geographic features, and microscopic items
 
-The catalog is a flat JSON array of `CatalogItem` objects. A build-time or manual script can regenerate it from the source CSVs plus additional data files.
+The catalog is a flat JSON array of `CatalogItem` objects. All sizes are stored in kilometers.
+
+### Preset Distances
+
+23 preset distances are defined in `distances.ts`, covering:
+- Solar system: Sun to all planets, asteroid belt, Kuiper belt, Oort cloud edges
+- Stellar: Sun to Alpha Centauri, Sirius, Betelgeuse
+- Galactic: Sun to galactic center
+- Intergalactic: Milky Way to Andromeda

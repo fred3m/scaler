@@ -125,9 +125,11 @@ In distance mode, the result cards show scaled distances rather than scaled diam
 
 ### Quick Presets
 Preset buttons for common scenarios:
-- "Solar System (planet sizes)" — Sun as reference, all planets as results
-- "Solar System (distances)" — Neptune orbit as reference, all planet distances as results
-- "Stars" — Sun as reference, other notable stars as results
+- "Solar System Sizes" — Sun as a basketball, all planets as results
+- "Space Distances" — Neptune orbit as a football field, all planet/belt/cloud distances as results
+- "Star Sizes" — Sun as a basketball, notable stars compared
+- "Microscopic World" — Human hair width as a football field, cells/bacteria/atoms as results
+- "Earth as a Marble" — Earth as a 1-inch marble, planets scaled accordingly
 
 ## Responsive Behavior
 

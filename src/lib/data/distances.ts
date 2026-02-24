@@ -1,0 +1,200 @@
+import type { PresetDistance } from '../types/index.js';
+
+const AU_TO_KM = 1.496e8;
+const LY_TO_KM = 9.461e12;
+const PC_TO_KM = 3.08568e13;
+
+export const presetDistances: PresetDistance[] = [
+  {
+    id: 'earth-moon',
+    name: 'Earth to Moon',
+    from: 'Earth',
+    to: 'Moon',
+    distance_km: 384400,
+    category: 'solar-system',
+  },
+  {
+    id: 'sun-mercury',
+    name: 'Sun to Mercury',
+    from: 'Sun',
+    to: 'Mercury',
+    distance_km: 57.9e6,
+    category: 'solar-system',
+  },
+  {
+    id: 'sun-venus',
+    name: 'Sun to Venus',
+    from: 'Sun',
+    to: 'Venus',
+    distance_km: 108.2e6,
+    category: 'solar-system',
+  },
+  {
+    id: 'earth-sun',
+    name: 'Earth to Sun',
+    from: 'Earth',
+    to: 'Sun',
+    distance_km: 1 * AU_TO_KM,
+    category: 'solar-system',
+  },
+  {
+    id: 'sun-earth',
+    name: 'Sun to Earth',
+    from: 'Sun',
+    to: 'Earth',
+    distance_km: 149.6e6,
+    category: 'solar-system',
+  },
+  {
+    id: 'earth-mars',
+    name: 'Earth to Mars (closest)',
+    from: 'Earth',
+    to: 'Mars',
+    distance_km: 54.6e6,
+    category: 'solar-system',
+  },
+  {
+    id: 'sun-mars',
+    name: 'Sun to Mars',
+    from: 'Sun',
+    to: 'Mars',
+    distance_km: 227.9e6,
+    category: 'solar-system',
+  },
+  {
+    id: 'sun-jupiter',
+    name: 'Sun to Jupiter',
+    from: 'Sun',
+    to: 'Jupiter',
+    distance_km: 778.6e6,
+    category: 'solar-system',
+  },
+  {
+    id: 'sun-saturn',
+    name: 'Sun to Saturn',
+    from: 'Sun',
+    to: 'Saturn',
+    distance_km: 1433.5e6,
+    category: 'solar-system',
+  },
+  {
+    id: 'sun-uranus',
+    name: 'Sun to Uranus',
+    from: 'Sun',
+    to: 'Uranus',
+    distance_km: 2872.5e6,
+    category: 'solar-system',
+  },
+  {
+    id: 'sun-neptune',
+    name: 'Sun to Neptune',
+    from: 'Sun',
+    to: 'Neptune',
+    distance_km: 4495.1e6,
+    category: 'solar-system',
+  },
+  {
+    id: 'sun-pluto',
+    name: 'Sun to Pluto',
+    from: 'Sun',
+    to: 'Pluto',
+    distance_km: 5906.4e6,
+    category: 'solar-system',
+  },
+  {
+    id: 'asteroid-belt-inner',
+    name: 'Asteroid Belt (inner edge)',
+    from: 'Sun',
+    to: 'Asteroid Belt inner',
+    distance_km: 2.06 * AU_TO_KM,
+    category: 'solar-system',
+  },
+  {
+    id: 'asteroid-belt-outer',
+    name: 'Asteroid Belt (outer edge)',
+    from: 'Sun',
+    to: 'Asteroid Belt outer',
+    distance_km: 3.27 * AU_TO_KM,
+    category: 'solar-system',
+  },
+  {
+    id: 'kuiper-belt-inner',
+    name: 'Kuiper Belt (inner edge)',
+    from: 'Sun',
+    to: 'Kuiper Belt inner',
+    distance_km: 30 * AU_TO_KM,
+    category: 'solar-system',
+  },
+  {
+    id: 'kuiper-belt-outer',
+    name: 'Kuiper Belt (outer edge)',
+    from: 'Sun',
+    to: 'Kuiper Belt outer',
+    distance_km: 50 * AU_TO_KM,
+    category: 'solar-system',
+  },
+  {
+    id: 'oort-cloud-inner',
+    name: 'Oort Cloud (inner edge)',
+    from: 'Sun',
+    to: 'Oort Cloud inner',
+    distance_km: 5000 * AU_TO_KM,
+    category: 'solar-system',
+  },
+  {
+    id: 'oort-cloud-outer',
+    name: 'Oort Cloud (outer edge)',
+    from: 'Sun',
+    to: 'Oort Cloud outer',
+    distance_km: 50000 * AU_TO_KM,
+    category: 'solar-system',
+  },
+  {
+    id: 'sun-alpha-centauri',
+    name: 'Sun to Alpha Centauri',
+    from: 'Sun',
+    to: 'Alpha Centauri',
+    distance_km: 4.367 * LY_TO_KM,
+    category: 'stellar',
+  },
+  {
+    id: 'sun-sirius',
+    name: 'Sun to Sirius',
+    from: 'Sun',
+    to: 'Sirius',
+    distance_km: 8.6 * LY_TO_KM,
+    category: 'stellar',
+  },
+  {
+    id: 'sun-betelgeuse',
+    name: 'Sun to Betelgeuse',
+    from: 'Sun',
+    to: 'Betelgeuse',
+    distance_km: 700 * LY_TO_KM,
+    category: 'stellar',
+  },
+  {
+    id: 'sun-galactic-center',
+    name: 'Sun to Galactic Center',
+    from: 'Sun',
+    to: 'Galactic Center',
+    distance_km: 8000 * PC_TO_KM,
+    category: 'galactic',
+  },
+  {
+    id: 'milky-way-andromeda',
+    name: 'Milky Way to Andromeda',
+    from: 'Milky Way',
+    to: 'Andromeda Galaxy',
+    distance_km: 2.537e6 * LY_TO_KM,
+    category: 'intergalactic',
+  },
+];
+
+export function getPresetDistances(): PresetDistance[] {
+  return presetDistances;
+}
+
+export function getPresetDistance(id: string): PresetDistance | undefined {
+  return presetDistances.find(d => d.id === id);
+}
